@@ -104,11 +104,8 @@ export function Contact() {
               className={btnGhost}
             >
               <IconWhatsApp />
-              <span className="inline-flex flex-wrap items-center gap-x-1.5 gap-y-0.5">
-                <span>WhatsApp</span>
-                <span className="text-[var(--muted)]">· {portfolio.phone}</span>
-              </span>
-            </Link>
+              WhatsApp            
+              </Link>
           </div>
         </motion.div>
 
